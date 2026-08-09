@@ -1,0 +1,7 @@
+/vendor/
+/.phpunit.result.cache
+/customer-club-wallet.zip
+/.idea/
+/.vscode/
+Thumbs.db
+.DS_Store

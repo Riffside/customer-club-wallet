@@ -1,0 +1,78 @@
+.customer-club-wallet {
+	--ccw-accent: #6d28d9;
+	--ccw-border: #e7e2ef;
+	--ccw-muted: #706879;
+	background: #fff;
+	border: 1px solid var(--ccw-border);
+	border-radius: 18px;
+	box-shadow: 0 12px 34px rgb(44 30 65 / 9%);
+	display: grid;
+	gap: 18px;
+	padding: 20px;
+}
+
+.customer-club-wallet header {
+	background: linear-gradient(135deg, #4c1d95, #7c3aed);
+	border-radius: 14px;
+	color: #fff;
+	padding: 20px;
+}
+
+.customer-club-wallet header h2,
+.customer-club-wallet header span,
+.customer-club-wallet h3,
+.customer-club-wallet p {
+	margin: 0;
+}
+
+.customer-club-wallet__stats {
+	display: grid;
+	gap: 12px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.customer-club-wallet__stats section,
+.customer-club-wallet__convert {
+	border: 1px solid var(--ccw-border);
+	border-radius: 14px;
+	padding: 16px;
+}
+
+.customer-club-wallet__stats span,
+.customer-club-wallet__convert label {
+	color: var(--ccw-muted);
+	display: block;
+	font-size: 12px;
+}
+
+.customer-club-wallet__stats strong {
+	display: block;
+	font-size: 20px;
+	margin-top: 6px;
+}
+
+.customer-club-wallet__convert form,
+.customer-club-wallet__convert form > div {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.customer-club-wallet__convert input {
+	border: 1px solid var(--ccw-border);
+	border-radius: 10px;
+	min-height: 42px;
+	padding: 0 12px;
+}
+
+.customer-club-wallet__convert .button {
+	border-radius: 10px;
+	min-height: 42px;
+}
+
+@media (max-width: 640px) {
+	.customer-club-wallet__stats {
+		grid-template-columns: 1fr;
+	}
+}

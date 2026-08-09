@@ -1,0 +1,53 @@
+name: Quality
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.3', '8.4']
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer:v2
+      - name: Validate Composer configuration
+        run: composer validate --strict --no-check-publish
+      - name: Install development tools
+        run: composer install --no-interaction --no-progress --prefer-dist
+      - name: Check PHP syntax
+        run: composer lint:php
+      - name: Check WordPress coding standards
+        run: composer lint
+      - name: Run unit tests
+        run: composer test
+
+  plugin-check:
+    name: WordPress Plugin Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Build distributable plugin
+        run: |
+          git archive --format=zip --prefix=customer-club-wallet/ -o customer-club-wallet.zip HEAD
+          mkdir plugin-build
+          unzip -q customer-club-wallet.zip -d plugin-build
+      - name: Run WordPress Plugin Check
+        uses: wordpress/plugin-check-action@v1
+        with:
+          build-dir: './plugin-build/customer-club-wallet'
+          exclude-checks: 'plugin_review_phpcs'

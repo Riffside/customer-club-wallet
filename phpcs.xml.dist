@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<ruleset name="Customer Club Wallet">
+	<description>WordPress coding standards for Customer Club Wallet.</description>
+	<file>customer-club-wallet.php</file>
+	<file>includes</file>
+	<file>uninstall.php</file>
+	<exclude-pattern>vendor/*</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<arg value="sp"/>
+	<rule ref="WordPress"/>
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="manage_woocommerce"/>
+			</property>
+		</properties>
+	</rule>
+	<rule ref="PHPCompatibilityWP">
+		<properties>
+			<property name="testVersion" value="7.4-"/>
+		</properties>
+	</rule>
+	<config name="minimum_supported_wp_version" value="6.4"/>
+</ruleset>

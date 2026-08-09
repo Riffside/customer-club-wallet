@@ -1,0 +1,334 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Customer Club Wallet 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/mamadflat/customer-club-wallet/issues\n"
+"POT-Creation-Date: 2026-08-09 16:00+0330\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Customer Club Wallet release tooling\n"
+
+#: includes/class-checkout.php:221
+msgid "%s is applied."
+msgstr ""
+
+#: includes/class-checkout.php:328
+msgid "%s was debited from wallet credit."
+msgstr ""
+
+#: includes/class-settings.php:164
+msgid "Allow customers to spend wallet credit at classic checkout"
+msgstr ""
+
+#: includes/class-privacy.php:121
+msgid "Amount"
+msgstr ""
+
+#: includes/class-checkout.php:439
+msgid "Automatic wallet restoration requires administrator review."
+msgstr ""
+
+#: includes/class-privacy.php:125
+msgid "Balance after"
+msgstr ""
+
+#: includes/class-builtin-adapter.php:22
+msgid "Built-in wallet"
+msgstr ""
+
+#: includes/class-settings.php:159
+msgid "Checkout spending"
+msgstr ""
+
+#: includes/class-conversions.php:45
+msgid "Choose a valid point amount that meets the minimum."
+msgstr ""
+
+#: includes/class-admin.php:23 includes/class-admin.php:24
+msgid "Club Wallet"
+msgstr ""
+
+#: includes/class-admin.php:42 includes/class-admin.php:43
+msgid "Conversions"
+msgstr ""
+
+#: includes/class-account.php:129
+msgid "Convert all"
+msgstr ""
+
+#: includes/class-account.php:128
+msgid "Convert points"
+msgstr ""
+
+#: includes/class-account.php:119
+msgid "Convert points to wallet credit"
+msgstr ""
+
+#: includes/class-conversions.php:200 includes/class-privacy.php:165
+msgid "Credit"
+msgstr ""
+
+#: includes/class-account.php:102 includes/class-privacy.php:26
+#: includes/class-privacy.php:42 includes/class-privacy.php:57
+#: includes/class-privacy.php:93 includes/class-settings.php:121
+msgid "Customer Club Wallet"
+msgstr ""
+
+#: includes/class-plugin.php:97
+msgid "Customer Club Wallet requires WooCommerce."
+msgstr ""
+
+#: includes/class-settings.php:169
+msgid "Data removal"
+msgstr ""
+
+#: includes/class-conversions.php:202 includes/class-privacy.php:137
+#: includes/class-privacy.php:177
+msgid "Date"
+msgstr ""
+
+#: includes/class-settings.php:174
+msgid ""
+"Delete wallet balances and transaction tables when the plugin is deleted"
+msgstr ""
+
+#: includes/class-settings.php:185
+msgid "Each %1$s currently adds %2$s to wallet credit."
+msgstr ""
+
+#: includes/class-settings.php:133
+msgid "Enable point-to-wallet conversion"
+msgstr ""
+
+#: includes/class-privacy.php:133
+msgid "Event key"
+msgstr ""
+
+#: includes/class-privacy.php:129
+msgid "Event type"
+msgstr ""
+
+#: includes/class-settings.php:136
+msgid ""
+"Install and activate Customer Club 2.0.0 or newer to enable point "
+"conversion."
+msgstr ""
+
+#: includes/class-installer.php:22
+msgid "Install and activate WooCommerce first."
+msgstr ""
+
+#: includes/class-settings.php:122
+msgid ""
+"Manage wallet payments and the optional Customer Club point conversion."
+msgstr ""
+
+#: includes/class-settings.php:141
+msgid "Minimum points"
+msgstr ""
+
+#: includes/class-conversions.php:217
+msgid "No conversions have been recorded yet."
+msgstr ""
+
+#: includes/class-checkout.php:187
+msgid "No wallet credit is available for this order."
+msgstr ""
+
+#: includes/class-checkout.php:512
+msgid "No wallet payments have been recorded."
+msgstr ""
+
+#: includes/class-checkout.php:504
+msgid "Order"
+msgstr ""
+
+#: includes/class-admin.php:51 includes/class-admin.php:52
+msgid "Payments"
+msgstr ""
+
+#: includes/class-settings.php:128
+msgid "Point conversion"
+msgstr ""
+
+#: includes/class-conversions.php:42
+msgid "Point conversion is currently unavailable."
+msgstr ""
+
+#: includes/class-account.php:133
+msgid "Point conversion is disabled by the store administrator."
+msgstr ""
+
+#: includes/class-account.php:108 includes/class-conversions.php:199
+#: includes/class-privacy.php:161
+msgid "Points"
+msgstr ""
+
+#: includes/class-account.php:125
+msgid "Points to convert"
+msgstr ""
+
+#: includes/class-checkout.php:213
+msgid "Remove credit"
+msgstr ""
+
+#: includes/class-checkout.php:506
+msgid "Restored"
+msgstr ""
+
+#: includes/class-settings.php:193
+msgid "Save wallet settings"
+msgstr ""
+
+#: includes/class-admin.php:33 includes/class-admin.php:34
+#: includes/class-plugin.php:84
+msgid "Settings"
+msgstr ""
+
+#: includes/class-checkout.php:507
+msgid "State"
+msgstr ""
+
+#: includes/class-conversions.php:201 includes/class-privacy.php:173
+msgid "Status"
+msgstr ""
+
+#: includes/class-account.php:103
+msgid "Store credit you can track"
+msgstr ""
+
+#: includes/class-account.php:98
+msgid ""
+"The conversion could not be completed. Check your balance and try again."
+msgstr ""
+
+#: includes/class-conversions.php:84
+msgid "The conversion request could not be created."
+msgstr ""
+
+#: includes/class-conversions.php:51
+msgid "The selected wallet is unavailable."
+msgstr ""
+
+#: includes/class-builtin-adapter.php:177
+msgid "The wallet balance could not be updated."
+msgstr ""
+
+#: includes/class-plugin.php:106
+msgid "The wallet plugin instance cannot be unserialized."
+msgstr ""
+
+#: includes/class-conversions.php:94
+msgid "The wallet provider is unavailable."
+msgstr ""
+
+#: includes/class-builtin-adapter.php:118
+msgid "The wallet request is invalid."
+msgstr ""
+
+#: includes/class-conversions.php:65
+msgid "This conversion request already failed. Submit a new request."
+msgstr ""
+
+#: includes/class-conversions.php:59
+msgid "This conversion request cannot be reused."
+msgstr ""
+
+#: includes/class-privacy.php:28
+msgid ""
+"This site may store wallet balances, immutable wallet transactions, point "
+"conversions, and wallet payment references for signed-in customers. "
+"Financial audit records may need to be retained where required by law."
+msgstr ""
+
+#: includes/class-builtin-adapter.php:141
+msgid "This wallet request key was already used with different values."
+msgstr ""
+
+#: includes/class-checkout.php:66
+msgid "Updating your order..."
+msgstr ""
+
+#: includes/class-checkout.php:213
+msgid "Use wallet credit"
+msgstr ""
+
+#: includes/class-checkout.php:505
+msgid "Used"
+msgstr ""
+
+#: includes/class-conversions.php:198
+msgid "User"
+msgstr ""
+
+#: includes/class-account.php:42
+msgid "Wallet"
+msgstr ""
+
+#: includes/class-account.php:113 includes/class-checkout.php:209
+#: includes/class-privacy.php:97
+msgid "Wallet balance"
+msgstr ""
+
+#: includes/class-privacy.php:206
+msgid ""
+"Wallet balances and immutable financial audit records were retained for "
+"accounting and fraud-prevention purposes."
+msgstr ""
+
+#: includes/class-conversions.php:194 includes/class-privacy.php:157
+msgid "Wallet conversions"
+msgstr ""
+
+#: includes/class-checkout.php:473
+msgid "Wallet credit"
+msgstr ""
+
+#: includes/class-checkout.php:67
+msgid "Wallet credit could not be applied."
+msgstr ""
+
+#: includes/class-checkout.php:192
+msgid "Wallet credit was applied to this order."
+msgstr ""
+
+#: includes/class-checkout.php:181
+msgid "Wallet credit was removed from this order."
+msgstr ""
+
+#: includes/class-checkout.php:320
+msgid "Wallet payment failed. No credit was charged."
+msgstr ""
+
+#: includes/class-checkout.php:500
+msgid "Wallet payments"
+msgstr ""
+
+#: includes/class-checkout.php:174
+msgid "Wallet payments are unavailable."
+msgstr ""
+
+#: includes/class-privacy.php:169 includes/class-settings.php:147
+msgid "Wallet provider"
+msgstr ""
+
+#: includes/class-privacy.php:117
+msgid "Wallet transactions"
+msgstr ""
+
+#: includes/class-conversions.php:106
+msgid "You do not have enough points."
+msgstr ""
+
+#: includes/class-account.php:94
+msgid "Your points were converted successfully."
+msgstr ""
+
+#: includes/class-builtin-adapter.php:149
+msgid "Your wallet balance is not enough for this payment."
+msgstr ""
+
+#: includes/class-checkout.php:249
+msgid "Your wallet balance or order total changed. Apply the credit again."
+msgstr ""

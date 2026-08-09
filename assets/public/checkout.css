@@ -1,0 +1,36 @@
+.customer-club-wallet-checkout {
+	align-items: center;
+	background: #faf8ff;
+	border: 1px solid #e7e2ef;
+	border-radius: 12px;
+	display: grid;
+	gap: 10px;
+	grid-template-columns: 1fr auto;
+	margin: 12px 0;
+	padding: 12px;
+}
+
+.customer-club-wallet-checkout > div {
+	display: flex;
+	flex-direction: column;
+}
+
+.customer-club-wallet-checkout span,
+.customer-club-wallet-checkout small {
+	color: #706879;
+	font-size: 12px;
+}
+
+.customer-club-wallet-checkout .button {
+	border-radius: 9px;
+	margin: 0;
+}
+
+.customer-club-wallet-checkout small {
+	grid-column: 1 / -1;
+}
+
+.customer-club-wallet-checkout.is-loading {
+	opacity: .65;
+	pointer-events: none;
+}
