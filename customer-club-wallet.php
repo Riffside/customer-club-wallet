@@ -9,8 +9,8 @@
  * Requires Plugins:  woocommerce
  * WC requires at least: 8.3
  * WC tested up to:   10.4
- * Author:            mohamad ahrari
- * Author URI:        https://github.com/mamadflat
+ * Author:            mohamadahrari.ir
+ * Author URI:        https://mohamadahrari.ir
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       customer-club-wallet
