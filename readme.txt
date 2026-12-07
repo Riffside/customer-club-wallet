@@ -6,7 +6,7 @@ Tested up to: 7.0
 Requires PHP: 7.4
 WC requires at least: 8.3
 WC tested up to: 10.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,6 +48,8 @@ Use `[customer_club_wallet_balance]`. It returns content only for a signed-in cu
 Not yet. Wallet checkout spending currently targets classic WooCommerce checkout.
 
 == Changelog ==
+= 1.0.1 =
+General-purpose public packaging and bilingual documentation.
 
 = 1.0.0 =
 * Extract wallet balances, conversion, checkout spending, restoration, adapters, and reports into an independent add-on.

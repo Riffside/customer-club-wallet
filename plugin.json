@@ -1,0 +1,34 @@
+{
+  "slug": "customer-club-wallet",
+  "name": "کیف پول ووکامرس و باشگاه مشتریان",
+  "summary": "کیف پول اعتباری ووکامرس با ثبت تراکنش و تبدیل اختیاری امتیاز.",
+  "features": [
+    "مانده و تاریخچهٔ تراکنش",
+    "مصرف اختیاری در تسویه‌حساب کلاسیک",
+    "بازگشت اعتبار سفارش لغوشده یا بازپرداخت‌شده"
+  ],
+  "requires": "WordPress 6.4+, WooCommerce 8.3+, PHP 7.4+; Customer Club 2.0+ for optional conversion",
+  "asset_pattern": "customer-club-wallet-*.zip",
+  "translations": {
+    "fa": {
+      "title": "کیف پول ووکامرس و باشگاه مشتریان",
+      "description": "کیف پول اعتباری ووکامرس با ثبت تراکنش و تبدیل اختیاری امتیاز.",
+      "requirements": "WordPress 6.4+، WooCommerce 8.3+، PHP 7.4+؛ باشگاه مشتریان ۲٫۰ یا جدیدتر برای تبدیل امتیاز",
+      "features": [
+        "مانده و تاریخچهٔ تراکنش",
+        "مصرف اختیاری در تسویه‌حساب کلاسیک",
+        "بازگشت اعتبار سفارش لغوشده یا بازپرداخت‌شده"
+      ]
+    },
+    "en": {
+      "title": "Customer Club Wallet for WooCommerce",
+      "description": "A WooCommerce store-credit wallet with an audit trail and optional points conversion.",
+      "requirements": "WordPress 6.4+, WooCommerce 8.3+, PHP 7.4+; Customer Club 2.0+ for optional conversion",
+      "features": [
+        "Balance and transaction history",
+        "Optional classic-checkout redemption",
+        "Restore credit on cancellation or refund"
+      ]
+    }
+  }
+}
